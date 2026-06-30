@@ -65,6 +65,6 @@ six==1.16.0
 typer==0.9.4
 typing_extensions==4.12.2
 uamqp==1.6.11
-urllib3==1.26.20
+urllib3==2.7.0
 wrapt==1.17.0
 zipp==3.21.0
